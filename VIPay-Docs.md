@@ -1,7 +1,7 @@
 # API 文档
 
 
-
+![](https://github.com/VIPaycool/VIPay/blob/main/vilogo.jpg)
 
 **特别说明1** : 开户后默认为测试环境，需登录商户后台绑定谷歌验证器，获取appKey与secret，绑定IP请求白名单
 
