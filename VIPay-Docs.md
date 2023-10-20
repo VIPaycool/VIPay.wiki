@@ -96,6 +96,52 @@ appKey=88888888&callbackUrl=www.baidu.com&nonce=12345678&orderAmount=100&orderId
 }
 ```
 
+## 入款异步通知回调
+
+
+**请求方式**:`POST`
+
+
+**请求数据类型**:`application/json`
+
+
+**请求参数**:
+
+
+| 参数名称 | 参数说明 | 类型 | schema |
+| -------- | -------- | ----- |----- | 
+|&emsp;&emsp;amount|实收金额-处理订单请使用实收金额，订单金额仅供对单使用|string||
+|&emsp;&emsp;commission|手续费|string||
+|&emsp;&emsp;orderAmount|订单金额-仅供对单使用|string||
+|&emsp;&emsp;orderId|商户订单号|string||
+|&emsp;&emsp;param|额外参数|string||
+|&emsp;&emsp;sign|sign|string||
+|&emsp;&emsp;status|入款状态（0:失败,1:成功）|string||
+
+
+**请求示例**:
+```javascript
+{
+                "amount": "",
+		"commission": "",
+		"orderAmount": "",
+		"orderId": "",
+		"param": "",
+		"sign": "",
+		"status": ""
+}
+```
+
+
+**响应示例**:
+
+收到回调，无论订单成功或失败，请立即返回字符串 success ,否则会认为请求失败，将会每间隔3s连续请求3次
+
+```javascript
+success
+```
+
+
 
 ## 入款查询
 
@@ -239,6 +285,52 @@ appKey=88888888&callbackUrl=www.baidu.com&nonce=12345678&orderAmount=100&orderId
 	},
 	"msg": ""
 }
+```
+## 出款回调
+
+
+**请求方式**:`POST`
+
+
+**请求数据类型**:`application/json`
+
+
+**请求参数**:
+
+
+| 参数名称 | 参数说明 | 类型 | schema |
+| -------- | -------- | ----- |----- | 
+|&emsp;&emsp;amount|出款金额|string||
+|&emsp;&emsp;commission|手续费|string||
+|&emsp;&emsp;message|失败信息，成功返回success,失败返回失败原因|string||
+|&emsp;&emsp;orderId|商户订单号|string||
+|&emsp;&emsp;param|额外参数|string||
+|&emsp;&emsp;sign|sign|string||
+|&emsp;&emsp;utr|出款utr|string||
+|&emsp;&emsp;status|出款状态（0:出款中,1:成功,2:失败）|string||
+
+
+
+**请求示例**:
+```javascript
+{
+        "amount": "",
+	"commission": "",
+	"message": "",
+	"orderId": "",
+	"param": "",
+	"sign": "",
+	"utr": "",
+	"status": ""
+}
+```
+
+**响应示例**:
+
+收到回调，无论订单成功或失败，请立即返回字符串 success ,否则会认为请求失败，将会每间隔3s连续请求3次
+
+```javascript
+success
 ```
 
 
