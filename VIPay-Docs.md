@@ -9,31 +9,19 @@
 
 ## 验签说明
 
-1.您需要按升序对所有参数进行排序，并添加“&”符号作为分隔符( **去除值为空字段，为空字段不参与签名** )
+1.您需要按升序对所有参数进行排序，并添加“&”符号作为分隔符( **去除值为空字段，为空字段不参与签名** ),将secret拼接在字符串最后
 
 输出如下：
 ```
-key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://pay.asqwwqqwas.com/pay/index.html&key6=12122112
+appKey=88888888&callbackUrl=www.baidu.com&nonce=12345678&orderAmount=100&orderId=aaa1234&param=123456&skipUrl=www.qq.com&secret=1234567890
 ```
 
-2.将secret拼接在字符串最后
-
-输出如下：
-```
-key1=1&key2=usuua&key3=https://www.fasfrt.com/&key4=test123460111&key5=https://pay.asqwwqqwas.com/pay/index.html&key6=12122112&secret=123123
-```
-
-3.用md5方式加密
+2.用md5方式加密,32位大写
 
 输出如下：
-```
-7280f1678b688e0973b5e70b1c8ad423
-```
-
-4.将MD5后得值转大写
 
 ```
-7280F1678B688E0973B5E70B1C8AD423
+0D20D91A4486A226A1D82AC371CFA6D9
 ```
 
 
