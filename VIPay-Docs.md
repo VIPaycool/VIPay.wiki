@@ -30,7 +30,7 @@ appKey=88888888&callbackUrl=www.baidu.com&nonce=12345678&orderAmount=100&orderId
 ## 入款
 
 
-**接口地址**:`/inr/recharge`
+**接口地址**:`https://api.vipay.cool/api/inr/recharge`
 
 
 **请求方式**:`POST`
@@ -147,7 +147,7 @@ success
 
 ## 入款查询
 
-**接口地址**:`/inr/recharge/query`
+**接口地址**:`https://api.vipay.cool/api/inr/recharge/query`
 
 
 **请求方式**:`POST`
@@ -216,7 +216,7 @@ success
 ## 出款
 
 
-**接口地址**:`/inr/payment`
+**接口地址**:`https://api.vipay.cool/api/inr/payment`
 
 
 **请求方式**:`POST`
@@ -338,7 +338,7 @@ success
 
 ## 出款查询
 
-**接口地址**:`/inr/payment/query`
+**接口地址**:`https://api.vipay.cool/api/inr/payment/query`
 
 
 **请求方式**:`POST`
@@ -415,7 +415,7 @@ success
 ## 余额查询
 
 
-**接口地址**:`/inr/balance/query`
+**接口地址**:`https://api.vipay.cool/api/inr/balance/query`
 
 
 **请求方式**:`POST`
