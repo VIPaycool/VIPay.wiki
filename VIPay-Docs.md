@@ -234,7 +234,7 @@ success
   "appKey": "",
   "callbackUrl": "",
   "account": "",
-  "ifsc": "",
+  "bankCode": "",
   "nonce": "",
   "orderId": "",
   "param": "",
@@ -253,7 +253,7 @@ success
 |appKey|appKey||true|string||
 |callbackUrl|回调地址||true|string||
 |account|账户||true|string||
-|ifsc|ifsc||true|string||
+|bankCode|ifsc||true|string||
 |nonce|随机字符串,最长不超过16位，注:不得使用重复字符串||true|string||
 |orderId|商户订单号||true|string||
 |param|额外参数||false|string||
