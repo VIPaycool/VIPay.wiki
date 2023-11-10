@@ -253,7 +253,7 @@ success
 |appKey|appKey||true|string||
 |callbackUrl|回调地址||true|string||
 |account|账户||true|string||
-|bankCode|印度填写ifsc，其他国家填写银行编码||true|string||
+|bankCode|印度填写ifsc，其他国家填写银行编码（详情见文档尾部）||true|string||
 |nonce|随机字符串,最长不超过16位，注:不得使用重复字符串||true|string||
 |orderId|商户订单号||true|string||
 |param|额外参数||false|string||
@@ -467,3 +467,70 @@ success
 	"msg": ""
 }
 ```
+# 印尼银行编码
+
+|	银行	|	银行编码
+| -------- | -------- |
+|	 BRI	|	002
+|	 Mandiri	|	008
+|	 BNI	|	009
+|	 Danamon	|	011
+|	 Permata	|	013
+|	 BCA	|	014
+|	 Maybank	|	016
+|	 Panin	|	019
+|	 CIMB Niaga	|	022
+|	 CIMB Niaga Syariah	|	022-
+|	 UOB	|	023
+|	 OCBC NISP	|	028
+|	 Citibank	|	031
+|	 Artha Graha Internasional	|	037
+|	 HSBC	|	041
+|	 DBS	|	046
+|	 STANDARD CHARTERED	|	050
+|	 CAPITAL INDONESIA	|	054
+|	 WOORI INDONESIA	|	068
+|	 BOC	|	069
+|	 MAYAPADA	|	097
+|	 BJB	|	110
+|	 Jateng	|	113
+|	 Jatim	|	114
+|	 Aceh	|	116
+|	 BPD Nusa Tenggara Barat	|	128
+|	 BPD BALI	|	129
+|	 Maluku Malut	|	131
+|	 BPD Papua	|	132
+|	 Muamalat Indonesia	|	147
+|	 MESTIKA DHARMA	|	151
+|	 Sinarmas	|	153
+|	 MASPION INDONESIA	|	157
+|	 GANESHA	|	161
+|	 ICBC	|	164
+|	 QNB INDONESIA	|	167
+|	 Maybank Syariah	|	200
+|	 WOORI SAUDARA	|	212
+|	 BTPN	|	213
+|	 Jabar Banten Syariah	|	425
+|	 Mega	|	426
+|	 Syariah Indonesia	|	451
+|	 JASA JAKARTA	|	472
+|	 Hana	|	484
+|	 Neo Commerce	|	490
+|	 DIGITAL BCA	|	501
+|	 Nationalnobu	|	503
+|	 MEGA SYARIAH	|	506
+|	 INA PERDANA	|	513
+|	 Sahabat Sampoerna	|	523
+|	 Seabank Indonesia	|	535
+|	 BCA Syariah	|	536
+|	 Jago	|	542
+|	 Hibank	|	553
+|	 INDEX SELINDO	|	555
+|	 VICTORIA INTERNATIONAL	|	566
+|	 CTBC INDONESIA	|	949
+|	 Commonwealth	|	950
+|	 DANA	|	 DANA
+|	 GOPAY	|	 GOPAY
+|	 LINKAJA	|	 LINKAJA
+|	 OVO	|	 OVO
+|	 SHOPEEPAY	|	 SHOPEEPAY
