@@ -534,3 +534,45 @@ success
 |	 LINKAJA	|	 LINKAJA
 |	 OVO	|	 OVO
 |	 SHOPEEPAY	|	 SHOPEEPAY
+
+#尼日利亚银行编码
+|	银行	|	银行编码
+| -------- | -------- |
+|	9 Payment Service Bank	|	3
+|	Access Bank	|	9
+|	Access Bank (Diamond)	|	10
+|	Ecobank Nigeria	|	73
+|	FCMB Easy Account	|	88
+|	Fidelity Bank	|	95
+|	First Bank of Nigeria	|	101
+|	First City Monument Bank	|	102
+|	Globus Bank	|	117
+|	GTMobile	|	124
+|	Guaranty Trust Bank	|	126
+|	Hasal Microfinance Bank	|	130
+|	Heritage Bank	|	133
+|	Jaiz Bank	|	148
+|	Keystone Bank	|	154
+|	Kuda Bank	|	156
+|	Mayfair MFB	|	167
+|	One Finance	|	203
+|	OPAY	|	204
+|	PalmPay	|	208
+|	Parallex Bank	|	210
+|	Petra Mircofinance Bank Plc	|	217
+|	Polaris Bank	|	220
+|	Providus Bank	|	223
+|	Stanbic IBTC @ease wallet	|	224
+|	Stanbic IBTC Bank	|	243
+|	Standard Chartered Bank	|	245
+|	Sterling Bank	|	248
+|	Suntrust Bank	|	250
+|	TAJ Bank	|	251
+|	TCF MFB	|	252
+|	Titan Bank	|	256
+|	Union Bank of Nigeria	|	267
+|	United Bank For Africa	|	268
+|	Unity Bank	|	269
+|	VFD Microfinance Bank	|	272
+|	Wema Bank	|	277
+|	Zenith Bank	|	284
