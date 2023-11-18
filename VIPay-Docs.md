@@ -535,7 +535,7 @@ success
 |	 OVO	|	 OVO
 |	 SHOPEEPAY	|	 SHOPEEPAY
 
-#尼日利亚银行编码
+# 尼日利亚银行编码
 |	银行	|	银行编码
 | -------- | -------- |
 |	9 Payment Service Bank	|	3
