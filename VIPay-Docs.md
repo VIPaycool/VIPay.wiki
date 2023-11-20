@@ -538,41 +538,29 @@ success
 # 尼日利亚银行编码
 |	银行	|	银行编码
 | -------- | -------- |
-|	9 Payment Service Bank	|	3
-|	Access Bank	|	9
-|	Access Bank (Diamond)	|	10
-|	Ecobank Nigeria	|	73
-|	FCMB Easy Account	|	88
-|	Fidelity Bank	|	95
-|	First Bank of Nigeria	|	101
-|	First City Monument Bank	|	102
-|	Globus Bank	|	117
-|	GTMobile	|	124
-|	Guaranty Trust Bank	|	126
-|	Hasal Microfinance Bank	|	130
-|	Heritage Bank	|	133
-|	Jaiz Bank	|	148
-|	Keystone Bank	|	154
-|	Kuda Bank	|	156
-|	Mayfair MFB	|	167
-|	One Finance	|	203
-|	OPAY	|	204
-|	PalmPay	|	208
-|	Parallex Bank	|	210
-|	Petra Mircofinance Bank Plc	|	217
-|	Polaris Bank	|	220
-|	Providus Bank	|	223
-|	Stanbic IBTC @ease wallet	|	224
-|	Stanbic IBTC Bank	|	243
-|	Standard Chartered Bank	|	245
-|	Sterling Bank	|	248
-|	Suntrust Bank	|	250
-|	TAJ Bank	|	251
-|	TCF MFB	|	252
-|	Titan Bank	|	256
-|	Union Bank of Nigeria	|	267
-|	United Bank For Africa	|	268
-|	Unity Bank	|	269
-|	VFD Microfinance Bank	|	272
-|	Wema Bank	|	277
-|	Zenith Bank	|	284
+|	Access Bank	|	80000001
+|	Ecobank Nigeria	|	80000004
+|	Fidelity Bank	|	80000006
+|	First Bank of Nigeria	|	80000007
+|	First City Monument Bank	|	80000008
+|	Globus Bank	|	80000040
+|	Guaranty Trust Bank	|	80000009
+|	Jaiz Bank	|	80000011
+|	Keystone Bank	|	80000012
+|	Kuda Bank	|	80000028
+|	Opay	|	80000030
+|	PalmPay	|	80000033
+|	Parallex Bank	|	80000014
+|	Providus Bank	|	80000015
+|	Polaris Bank	|	80000016
+|	Stanbic IBTC Bank	|	80000017
+|	Standard Chartered Bank	|	80000018
+|	Sterling Bank	|	80000019
+|	Suntrust Bank	|	80000020
+|	Union Bank of Nigeria	|	80000021
+|	United Bank For Africa	|	80000022
+|	Unity Bank	|	80000023
+|	VFD Microfinance Bank	|	80000044
+|	Wema Bank	|	80000024
+|	Zenith Bank	|	80000025
+
