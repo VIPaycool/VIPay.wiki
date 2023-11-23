@@ -136,6 +136,7 @@ appKey=88888888&callbackUrl=www.baidu.com&nonce=12345678&orderAmount=100&orderId
 
 
 **响应示例**:
+
 请技术大哥一定要注意amount为订单实际到账金额，有可能与订单金额orderAmount不一致
 
 收到回调，无论订单成功或失败，请立即返回字符串 success ,否则会认为请求失败，将会每间隔3s连续请求3次
