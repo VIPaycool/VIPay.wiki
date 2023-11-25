@@ -541,6 +541,7 @@ success
 |	银行	|	银行编码
 | -------- | -------- |
 |	Access Bank	|	80000001
+|	Access Bank (Diamond)	|	80000003
 |	Ecobank Nigeria	|	80000004
 |	Fidelity Bank	|	80000006
 |	First Bank of Nigeria	|	80000007
