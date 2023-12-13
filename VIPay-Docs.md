@@ -600,7 +600,7 @@ success
 	"msg": ""
 }
 ```
-## upi账户查询
+## UPI账户查询
 
 
 **接口地址**:`https://api.vipay.cool/api/inr/upi`
