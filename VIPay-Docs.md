@@ -469,6 +469,201 @@ success
 	"msg": ""
 }
 ```
+
+## UTR补单
+
+
+**接口地址**:`https://api.vipay.cool/api/inr/utr/order`
+
+
+**请求方式**:`POST`
+
+
+**请求数据类型**:`application/json`
+
+
+**请求示例**:
+
+
+```javascript
+{
+ "appKey": "",
+  "nonce": "",
+  "orderId": "",
+  "sign": ""
+  "utr": ""
+}
+```
+
+
+| 参数名称 | 参数说明 | 请求类型    | 是否必须 | 数据类型 | schema |
+| -------- | -------- | ----- | -------- | -------- | ------ |
+|appKey | appKey |   | true | string |  
+|nonce | 随机字符串,最长不超过16位，注:不得使用重复字符串 |   | true | string |  
+|orderId | 商户订单号 |   | true | string |  
+|sign | sign |   | true | string |  
+|utr | utr |   | true | string|
+
+
+
+
+
+**响应参数**:
+
+
+| 参数名称 | 参数说明 | 类型 | schema |
+| -------- | -------- | ----- |----- | 
+|code | 响应状态码 | integer(int32) | 成功1，失败0
+|data | 响应对象 | JSONObject | JSONObject
+|remark | 补单描述 | string |  
+|orderId | 商户订单号 | string |  
+|amount | utr金额 | string |  
+|status | nrcy:未收到 used:已被上分 rcy:补单成功 stp:账户已停止收款 aumt:金额不匹配 | string |  
+|msg | 响应信息 | string|
+
+
+
+**响应示例**:
+```javascript
+{
+"code": 0,
+	"data": {
+		"remark": "",
+		"orderId": "",
+		"amount": "",
+		"status": ""
+	},
+	"msg": ""
+}
+```
+## UTR查询
+
+
+**接口地址**:`https://api.vipay.cool/api/inr/utr/query`
+
+
+**请求方式**:`POST`
+
+
+**请求数据类型**:`application/json`
+
+
+**请求示例**:
+
+
+```javascript
+{
+ "appKey": "",
+  "nonce": "",
+  "sign": ""
+  "utr": ""
+}
+```
+
+
+| 参数名称 | 参数说明 | 请求类型    | 是否必须 | 数据类型 | schema |
+| -------- | -------- | ----- | -------- | -------- | ------ |
+|appKey | appKey | query  | true | string |  
+|nonce | 随机字符串,最长不超过16位，注:不得使用重复字符串 | query  | true | string |  
+|sign | sign | query  | true | string |  
+|utr | utr |  query | true | string|
+
+
+
+
+
+**响应参数**:
+
+
+| 参数名称 | 参数说明 | 类型 | schema |
+| -------- | -------- | ----- |----- | 
+|code | 响应状态码 | integer(int32) | 成功1，失败0
+|data | 响应对象 | JSONObject | JSONObject
+|remark | 补单描述 | string |  
+|orderId | 商户订单号 | string |  
+|amount | utr金额 | string |  
+|status | nrcy:未收到 used:已被上分 rcy:补单成功 stp:账户已停止收款 aumt:金额不匹配 | string |  
+|msg | 响应信息 | string|
+
+
+
+**响应示例**:
+```javascript
+{
+"code": 1,
+	"data": {
+		"remark": "",
+		"orderId": "",
+		"amount": "",
+		"status": ""
+	},
+	"msg": ""
+}
+```
+## upi账户查询
+
+
+**接口地址**:`https://api.vipay.cool/api/inr/upi`
+
+
+**请求方式**:`POST`
+
+
+**请求数据类型**:`application/json`
+
+
+**请求示例**:
+
+
+```javascript
+{
+ "appKey": "",
+  "nonce": "",
+  "sign": ""
+  "upi": ""
+}
+```
+
+
+| 参数名称 | 参数说明 | 请求类型    | 是否必须 | 数据类型 | schema |
+| -------- | -------- | ----- | -------- | -------- | ------ |
+|appKey | appKey | query  | true | string |  
+|nonce | 随机字符串,最长不超过16位，注:不得使用重复字符串 | query  | true | string |  
+|sign | sign |  query | true | string |  
+|upi | upi账户|  query | true | string|
+
+
+
+
+
+**响应参数**:
+
+
+| 参数名称 | 参数说明 | 类型 | schema |
+| -------- | -------- | ----- |----- | 
+|code | 响应状态码 | integer(int32) | 成功1，失败0
+|data | 响应对象 | JSONObject | JSONObject
+|remark | upi账户描述 | string |  
+|riskDate | 风控时间，当UPI已风控时，具备该字段 | string |  
+|upiStatus | 当归属我方UPI时，具备该字段 0使用中 1已风控 | string |  
+|belongStatus | 是否我方UPI 0不是我方UPI，1是我方UPI | string |  
+|upi | upi | string |  
+|msg | 响应信息 | string|
+
+**响应示例**:
+```javascript
+{
+"code": 1,
+	"data": {
+		"remark": "该UPI是我方收款账户!请提醒会员请勿保存付款!",
+		"riskDate": "2023-05-02 05:05:00",
+		"upiStatus": "0",
+		"belongStatus": "1",
+                "upi": "dragonPayment@upi"
+	},
+	"msg": ""
+}
+```
 # 印尼银行编码
 
 |	银行	|	银行编码
