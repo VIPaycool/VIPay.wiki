@@ -470,7 +470,7 @@ success
 }
 ```
 
-## UTR补单
+## UTR补单（仅适用于印度）
 
 
 **接口地址**:`https://api.vipay.cool/api/inr/utr/order`
@@ -536,7 +536,7 @@ success
 	"msg": ""
 }
 ```
-## UTR查询
+## UTR查询（仅适用于印度）
 
 
 **接口地址**:`https://api.vipay.cool/api/inr/utr/query`
@@ -600,7 +600,7 @@ success
 	"msg": ""
 }
 ```
-## UPI账户查询
+## UPI账户查询（仅适用于印度）
 
 
 **接口地址**:`https://api.vipay.cool/api/inr/upi`
