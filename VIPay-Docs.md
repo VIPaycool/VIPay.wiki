@@ -735,30 +735,37 @@ success
 # 尼日利亚银行编码
 |	银行	|	银行编码
 | -------- | -------- |
-|	Access Bank	|	80000001
-|	Access Bank (Diamond)	|	80000003
-|	Ecobank Nigeria	|	80000004
-|	Fidelity Bank	|	80000006
-|	First Bank of Nigeria	|	80000007
-|	First City Monument Bank	|	80000008
-|	Globus Bank	|	80000040
-|	Guaranty Trust Bank	|	80000009
-|	Jaiz Bank	|	80000011
-|	Keystone Bank	|	80000012
-|	Kuda Bank	|	80000028
-|	Opay	|	80000030
-|	PalmPay	|	80000033
-|	Parallex Bank	|	80000014
-|	Providus Bank	|	80000015
-|	Polaris Bank	|	80000016
-|	Stanbic IBTC Bank	|	80000017
-|	Standard Chartered Bank	|	80000018
-|	Sterling Bank	|	80000019
-|	Suntrust Bank	|	80000020
-|	Union Bank of Nigeria	|	80000021
-|	United Bank For Africa	|	80000022
-|	Unity Bank	|	80000023
-|	VFD Microfinance Bank	|	80000044
-|	Wema Bank	|	80000024
-|	Zenith Bank	|	80000025
+|	Access Bank	|	NG0009
+|	Access Bank (Diamond)	|	NG0010
+|	Ecobank Nigeria	|	NG0073
+|	Fidelity Bank	|	NG0095
+|	First Bank of Nigeria	|	NG0101
+|	First City Monument Bank	|	NG0102
+|	Globus Bank	|	NG0117
+|	Guaranty Trust Bank	|	NG0126
+|	Heritage Bank	|	NG0133
+|	Jaiz Bank	|	NG0148
+|	Keystone Bank	|	NG0154
+|	Kuda Bank	|	NG0156
+|	One Finance	|	NG0204
+|	Opay	|	NG0208
+|	PalmPay	|	NG0210
+|	Parallex Bank	|	NG0220
+|	Polaris Bank	|	NG0223
+|	Providus Bank	|	NG0242
+|	Stanbic IBTC Bank	|	NG0243
+|	Standard Chartered Bank	|	NG0245
+|	Sterling Bank	|	NG0248
+|	Suntrust Bank	|	NG0250
+|	Sparkle Microfinance Bank	|	NG0251
+|	TAJ Bank	|	NG0251
+|	TCF	|	NG0252
+|	TITAN TRUST BANK 	|	NG0256
+|	Union Bank of Nigeria	|	NG0267
+|	United Bank For Africa	|	NG0268
+|	Unity Bank	|	NG0269
+|	VFD Microfinance Bank	|	NG0272
+|	Wema Bank	|	NG0277
+|	Zenith Bank	|	NG0283
+
 
